@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 4 · Condições | TIC 6.º ano</title>
+<link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body>
+<header class="topo"><div class="wrap">
+  <div class="migalhas"><a href="index.html">TIC 6.º ano · 2.º período</a> › Aula 4</div>
+  <h1>Condições: o jogo do labirinto</h1>
+  <p>“Se… então…”: como um programa toma decisões.</p>
+</div></header>
+
+<main>
+<section class="objetivos">
+  <h2>🎯 Hoje vais aprender a…</h2>
+  <ul>
+    <li>usar os blocos <span class="bloco b-controlo">se … então</span> e <span class="bloco b-controlo">se … então … senão</span>;</li>
+    <li>usar sensores para o programa “perceber” o que acontece;</li>
+    <li>criar um jogo de labirinto.</li>
+  </ul>
+</section>
+
+<h2>1. Decisões no dia a dia</h2>
+<p>Estamos sempre a tomar decisões com base numa <strong>condição</strong>:</p>
+<div class="cartao">
+  <b>SE</b> estiver a chover, <b>ENTÃO</b> levo o guarda-chuva.<br>
+  <b>SE</b> o semáforo estiver verde, <b>ENTÃO</b> atravesso, <b>SENÃO</b> espero.
+</div>
+<p>A condição é uma pergunta cuja resposta só pode ser <b>verdadeiro</b> ou <b>falso</b>. Lembras-te do losango dos fluxogramas da Aula 1? É a mesma ideia!</p>
+
+<h2>2. Desenhar o labirinto</h2>
+<ol class="passos">
+  <li>Cria um projeto novo. Clica no <b>Palco</b> (à direita) e depois no separador <b>Cenários</b>.</li>
+  <li>Com a ferramenta <b>Retângulo</b> ou <b>Linha</b>, desenha as paredes do labirinto a <b>preto</b>. Deixa caminhos largos!</li>
+  <li>Desenha um quadrado <b>verde</b> no sítio onde fica a meta.</li>
+  <li>Escolhe um ator pequeno (por exemplo, uma bola) ou reduz o gato: em <b>Tamanho</b>, escreve 30.</li>
+</ol>
+
+<h2>3. Mover o ator</h2>
+<p>Desta vez vamos usar um único programa com <span class="bloco b-controlo">repete para sempre</span> e várias condições:</p>
+<div class="codigo">
+  <span class="l"><span class="bloco b-eventos">Quando alguém clicar em 🏳️</span></span>
+  <span class="l"><span class="bloco b-movimento">vai para x: -200 y: -150</span> <small>(a partida do teu labirinto)</small></span>
+  <span class="l"><span class="bloco b-controlo">repete para sempre</span></span>
+  <span class="in1"><span class="bloco b-controlo">se</span> <span class="bloco b-sensores">a tecla seta para a direita está pressionada?</span> <span class="bloco b-controlo">então</span></span>
+  <span class="in2"><span class="bloco b-movimento">adiciona 3 ao teu x</span></span>
+  <span class="in1"><span class="bloco b-controlo">se</span> <span class="bloco b-sensores">a tecla seta para a esquerda está pressionada?</span> <span class="bloco b-controlo">então</span></span>
+  <span class="in2"><span class="bloco b-movimento">adiciona -3 ao teu x</span></span>
+  <span class="in1"><span class="bloco b-controlo">se</span> <span class="bloco b-sensores">a tecla seta para cima está pressionada?</span> <span class="bloco b-controlo">então</span></span>
+  <span class="in2"><span class="bloco b-movimento">adiciona 3 ao teu y</span></span>
+  <span class="in1"><span class="bloco b-controlo">se</span> <span class="bloco b-sensores">a tecla seta para baixo está pressionada?</span> <span class="bloco b-controlo">então</span></span>
+  <span class="in2"><span class="bloco b-movimento">adiciona -3 ao teu y</span></span>
+</div>
+
+<h2>4. Tocar nas paredes e chegar à meta</h2>
+<p>Acrescenta estas duas condições <b>dentro</b> do mesmo <span class="bloco b-controlo">repete para sempre</span>:</p>
+<div class="codigo">
+  <span class="in1"><span class="bloco b-controlo">se</span> <span class="bloco b-sensores">estás a tocar na cor ⬛ preto?</span> <span class="bloco b-controlo">então</span></span>
+  <span class="in2"><span class="bloco b-som">toca o som Pop</span></span>
+  <span class="in2"><span class="bloco b-movimento">vai para x: -200 y: -150</span></span>
+  <span class="in1"><span class="bloco b-controlo">se</span> <span class="bloco b-sensores">estás a tocar na cor 🟩 verde?</span> <span class="bloco b-controlo">então</span></span>
+  <span class="in2"><span class="bloco b-aparencia">diz Consegui! 🎉 durante 2 segundos</span></span>
+  <span class="in2"><span class="bloco b-controlo">pára tudo</span></span>
+</div>
+<div class="dica">Para escolher a cor no bloco <span class="bloco b-sensores">estás a tocar na cor?</span>, clica no quadradinho da cor e depois no conta-gotas. A seguir, clica numa parede do labirinto no palco.</div>
+<div class="atencao">Se o ator voltar sempre ao início sem tocar em nada, é provável que já esteja a tocar numa parede na posição de partida. Muda o x e o y da partida.</div>
+
+<h2>5. Se… então… senão</h2>
+<p>O bloco <span class="bloco b-controlo">se … então … senão</span> tem dois caminhos: um para quando a condição é verdadeira e outro para quando é falsa. Por exemplo:</p>
+<div class="codigo">
+  <span class="l"><span class="bloco b-controlo">se</span> <span class="bloco b-sensores">estás a tocar em ponteiro do rato?</span> <span class="bloco b-controlo">então</span></span>
+  <span class="in1"><span class="bloco b-aparencia">muda o traje para traje2</span></span>
+  <span class="l"><span class="bloco b-controlo">senão</span></span>
+  <span class="in1"><span class="bloco b-aparencia">muda o traje para traje1</span></span>
+</div>
+<div class="desafio">Acrescenta um segundo ator “inimigo” que anda de um lado para o outro num corredor do labirinto. Se o teu ator lhe tocar, volta à partida!<br>
+Pista para o inimigo: <span class="bloco b-controlo">repete para sempre</span> → <span class="bloco b-movimento">anda 3 passos</span> → <span class="bloco b-movimento">se estiveres a bater na borda, ressalta</span>.</div>
+
+<h2>6. Entregar</h2>
+<p>Guarda como <code>Aula4_PrimeiroNome</code> e entrega a ligação na <b>tarefa da Aula 4 no Teams</b>. Pede a um colega que experimente o teu labirinto!</p>
+<a class="botao" href="fichas/ficha04.pdf">📄 Ficha 4 (PDF)</a>
+
+<h2>✅ Verifica o que aprendeste</h2>
+<div id="quiz"></div>
+
+<nav class="navaulas">
+  <a class="botao sec" href="aula03.html">← Aula 3</a>
+  <a class="botao" href="aula05.html">Aula 5 →</a>
+</nav>
+</main>
+<footer>TIC · 6.º ano · 2.º período · Pensamento computacional e programação</footer>
+<script>
+window.QUIZ = [
+  {p:"Uma condição pode ter que respostas?", o:["Só números","Verdadeiro ou falso","Qualquer palavra","Cores"], c:1, e:"Uma condição é uma pergunta de sim/não: verdadeiro ou falso."},
+  {p:"No labirinto, porque usamos 'repete para sempre' à volta dos blocos 'se'?", o:["Para o jogo ficar mais lento","Para o programa estar sempre a verificar as teclas e as cores","Para desenhar o labirinto","Para mudar o cenário"], c:1, e:"Sem o ciclo, as condições só seriam verificadas uma vez."},
+  {p:"O que faz o bloco 'adiciona 3 ao teu x'?", o:["Move o ator 3 passos para a direita","Move o ator 3 passos para cima","Aumenta o tamanho do ator","Roda o ator 3 graus"], c:0, e:"O x é a posição horizontal; aumentar o x é ir para a direita."},
+  {p:"Em 'se … então … senão', quando é que se executam os blocos do 'senão'?", o:["Sempre","Quando a condição é verdadeira","Quando a condição é falsa","Nunca"], c:2, e:"O 'senão' é o caminho para quando a condição é falsa."},
+  {p:"Que forma do fluxograma corresponde ao bloco 'se … então'?", o:["Oval","Retângulo","Losango","Seta"], c:2, e:"O losango representa uma decisão, tal como o bloco 'se'."}
+];
+</script>
+<script src="assets/quiz.js"></script>
+</body>
+</html>

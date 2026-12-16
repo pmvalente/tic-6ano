@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 7 · Conhecer o micro:bit | TIC 6.º ano</title>
+<link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body>
+<header class="topo"><div class="wrap">
+  <div class="migalhas"><a href="index.html">TIC 6.º ano · 2.º período</a> › Aula 7</div>
+  <h1>Conhecer o micro:bit</h1>
+  <p>Da programação no ecrã para um objeto que podes segurar na mão.</p>
+</div></header>
+
+<main>
+<section class="objetivos">
+  <h2>🎯 Hoje vais aprender a…</h2>
+  <ul>
+    <li>identificar as partes da placa micro:bit;</li>
+    <li>programar o micro:bit no MakeCode e testar no simulador;</li>
+    <li>transferir o programa para a placa.</li>
+  </ul>
+</section>
+
+<h2>1. O que é o micro:bit?</h2>
+<p>O <strong>micro:bit</strong> é um pequeno computador do tamanho de um cartão. Programamo-lo no computador e depois o programa passa para a placa, que funciona sozinha (com pilhas ou ligada por USB).</p>
+<table>
+  <tr><th>Parte</th><th>Para que serve</th></tr>
+  <tr><td>💡 <b>25 LED</b> (5 × 5)</td><td>Mostrar letras, números, ícones e desenhos.</td></tr>
+  <tr><td>🔘 <b>Botões A e B</b></td><td>Dar ordens à placa (entradas).</td></tr>
+  <tr><td>🧭 <b>Acelerómetro e bússola</b></td><td>Detetar movimento, inclinação, agitar e direção.</td></tr>
+  <tr><td>🌡️ <b>Sensor de temperatura e de luz</b></td><td>Medir a temperatura e a luz ambiente.</td></tr>
+  <tr><td>📡 <b>Rádio e Bluetooth</b></td><td>Comunicar com outros micro:bit.</td></tr>
+  <tr><td>🔌 <b>Porta USB e ligador de pilhas</b></td><td>Receber o programa e energia.</td></tr>
+</table>
+<div class="cartao">
+  Um computador funciona sempre assim: <b>ENTRADA → PROCESSAMENTO → SAÍDA</b>.<br>
+  Exemplo: carregas no botão A (entrada) → o programa decide o que fazer (processamento) → aparece um coração nos LED (saída).
+</div>
+
+<h2>2. Abrir o MakeCode</h2>
+<ol class="passos">
+  <li>Vai a <a href="https://makecode.microbit.org" target="_blank" rel="noopener">makecode.microbit.org</a> e clica em <b>Novo Projeto</b>. Dá-lhe o nome <code>Aula7_PrimeiroNome</code>.</li>
+  <li>Se estiver em inglês: ⚙️ (definições) → <b>Language</b> → <b>Português (Portugal)</b>.</li>
+  <li>À esquerda está o <b>simulador</b> (um micro:bit virtual), ao centro as categorias de blocos e à direita a área de programação.</li>
+</ol>
+<div class="dica">Os nomes dos blocos podem mudar um pouco conforme a língua escolhida. Guia-te pelas <b>cores</b> e pelos <b>ícones</b>.</div>
+
+<h2>3. Primeiro programa: crachá e coração</h2>
+<div class="codigo">
+  <span class="l"><span class="bloco b-mb-basico">no início</span></span>
+  <span class="in1"><span class="bloco b-mb-basico">mostrar texto "Ola, sou a Ana"</span></span>
+  <span class="l"><span class="bloco b-mb-basico">para sempre</span></span>
+  <span class="in1"><span class="bloco b-mb-basico">mostrar ícone ❤️ (grande)</span></span>
+  <span class="in1"><span class="bloco b-mb-basico">mostrar ícone ♡ (pequeno)</span></span>
+</div>
+<p>Observa o simulador: o texto passa uma vez e depois o coração “bate” sem parar.</p>
+<div class="atencao">Os LED do micro:bit não mostram acentos nem “ç”. Escreve <code>Ola</code> em vez de <code>Olá</code>.</div>
+
+<h2>4. Usar os botões</h2>
+<div class="codigo">
+  <span class="l"><span class="bloco b-mb-input">quando o botão A é pressionado</span></span>
+  <span class="in1"><span class="bloco b-mb-basico">mostrar ícone 🙂</span></span>
+  <span class="l"><span class="bloco b-mb-input">quando o botão B é pressionado</span></span>
+  <span class="in1"><span class="bloco b-mb-basico">mostrar ícone ☹️</span></span>
+  <span class="l"><span class="bloco b-mb-input">quando o botão A+B é pressionado</span></span>
+  <span class="in1"><span class="bloco b-mb-basico">limpar ecrã</span></span>
+</div>
+<p>No simulador, clica nos botões A e B para testar. (Para este teste, tira os blocos do <span class="bloco b-mb-basico">para sempre</span>.)</p>
+
+<h2>5. Desenhar nos LED</h2>
+<p>O bloco <span class="bloco b-mb-basico">mostrar LEDs</span> tem uma grelha de 5 × 5. Clica nos quadrados para os acender e criar o teu desenho (um animal, uma letra, um emoji…). Junta vários seguidos, com <span class="bloco b-mb-basico">pausa (ms) 200</span> entre eles, para criares uma <b>animação</b>.</p>
+
+<h2>6. Passar o programa para a placa</h2>
+<ol class="passos">
+  <li>Liga o micro:bit ao computador com o cabo USB.</li>
+  <li>Clica em <b>Transferir</b>. Se o browser pedir para <b>emparelhar</b> o micro:bit, segue as instruções e o programa passa diretamente.</li>
+  <li>Se não for possível emparelhar, é descarregado um ficheiro <code>.hex</code>: arrasta-o para a unidade <b>MICROBIT</b> no Explorador de Ficheiros.</li>
+  <li>Espera que a luz amarela da placa pare de piscar. O programa começa sozinho!</li>
+</ol>
+<div class="atencao">Segura a placa pelas extremidades e não toques nos componentes com objetos metálicos. Desliga o cabo com cuidado.</div>
+<div class="desafio">Cria um “dado de emoções”: o botão A mostra uma emoção, o botão B outra, e A+B mostra uma animação com 3 desenhos.</div>
+
+<h2>7. Entregar</h2>
+<p>No MakeCode, clica em <b>Partilhar</b> → <b>Publicar projeto</b>, copia a ligação e entrega-a na <b>tarefa da Aula 7 no Teams</b>.</p>
+<a class="botao" href="fichas/ficha07.pdf">📄 Ficha 7 (PDF)</a>
+
+<h2>✅ Verifica o que aprendeste</h2>
+<div id="quiz"></div>
+
+<nav class="navaulas">
+  <a class="botao sec" href="aula06.html">← Aula 6</a>
+  <a class="botao" href="aula08.html">Aula 8 →</a>
+</nav>
+</main>
+<footer>TIC · 6.º ano · 2.º período · Pensamento computacional e programação</footer>
+<script>
+window.QUIZ = [
+  {p:"Quantos LED tem o ecrã do micro:bit?", o:["9","16","25","100"], c:2, e:"É uma grelha de 5 × 5 = 25 LED."},
+  {p:"No micro:bit, carregar no botão A é…", o:["uma entrada","uma saída","um sensor de luz","um cabo"], c:0, e:"Os botões são entradas: dão informação ao programa."},
+  {p:"Qual é a diferença entre 'no início' e 'para sempre'?", o:["Não há diferença","'no início' corre uma vez; 'para sempre' repete sem parar","'para sempre' corre uma vez; 'no início' repete","Os dois só funcionam com botões"], c:1, e:"'Para sempre' é um ciclo infinito, como no Scratch."},
+  {p:"Para que serve o simulador do MakeCode?", o:["Para testar o programa sem a placa","Para carregar a bateria","Para apagar o micro:bit","Para ligar à Internet"], c:0, e:"O simulador é um micro:bit virtual no ecrã."},
+  {p:"Que ficheiro passa para a unidade MICROBIT quando não é possível emparelhar?", o:[".docx",".hex",".mp3",".jpg"], c:1, e:"O programa é guardado num ficheiro .hex."}
+];
+</script>
+<script src="assets/quiz.js"></script>
+</body>
+</html>

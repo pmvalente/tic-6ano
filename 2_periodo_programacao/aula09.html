@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 9 · Projeto final micro:bit | TIC 6.º ano</title>
+<link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body>
+<header class="topo"><div class="wrap">
+  <div class="migalhas"><a href="index.html">TIC 6.º ano · 2.º período</a> › Aula 9</div>
+  <h1>Projeto final: micro:bit em rede</h1>
+  <p>Envia mensagens por rádio, cria o teu projeto, mostra-o à turma e avalia o teu trabalho.</p>
+</div></header>
+
+<main>
+<section class="objetivos">
+  <h2>🎯 Hoje vais…</h2>
+  <ul>
+    <li>pôr dois micro:bit a comunicar por rádio;</li>
+    <li>criar um pequeno projeto, a pares, que junte o que aprendeste;</li>
+    <li>apresentar o projeto e fazer a tua autoavaliação.</li>
+  </ul>
+</section>
+
+<h2>1. Mensagens por rádio 📡</h2>
+<p>Os micro:bit conseguem falar uns com os outros sem fios. Para isso, têm de estar no <b>mesmo grupo de rádio</b> (como um canal de walkie-talkie).</p>
+<div class="codigo">
+  <span class="l"><span class="bloco b-mb-basico">no início</span></span>
+  <span class="in1"><span class="bloco b-mb-radio">rádio definir grupo 7</span> <small>(cada par usa um número diferente!)</small></span>
+  <span class="l"><span class="bloco b-mb-input">quando o botão A é pressionado</span></span>
+  <span class="in1"><span class="bloco b-mb-radio">rádio enviar número 1</span></span>
+  <span class="l"><span class="bloco b-mb-input">quando o botão B é pressionado</span></span>
+  <span class="in1"><span class="bloco b-mb-radio">rádio enviar número 2</span></span>
+  <span class="l"><span class="bloco b-mb-radio">ao receber pelo rádio receivedNumber</span></span>
+  <span class="in1"><span class="bloco b-mb-logic">se</span> <span class="bloco b-variaveis">receivedNumber</span> <span class="bloco b-mb-logic">= 1</span> <span class="bloco b-mb-logic">então</span></span>
+  <span class="in2"><span class="bloco b-mb-basico">mostrar ícone 🙂</span></span>
+  <span class="in1"><span class="bloco b-mb-logic">senão</span></span>
+  <span class="in2"><span class="bloco b-mb-basico">mostrar ícone ❤️</span></span>
+</div>
+<p>Passem o <b>mesmo programa</b> para as duas placas. Quando carregas no A da tua placa, a do teu colega mostra uma cara sorridente!</p>
+<div class="dica">No simulador, quando usas blocos de rádio, aparece automaticamente uma <b>segunda placa</b> para testares a comunicação.</div>
+<div class="atencao">Comunicar em rede também tem regras: só se enviam mensagens <b>respeitosas</b>, e só para quem as quer receber. É igual nas redes sociais!</div>
+
+<h2>2. Escolhe o teu projeto (a pares)</h2>
+<div class="grelha">
+  <div class="cartao"><b>✊✋✌️ Pedra, papel, tesoura</b><br>Ao agitar, escolhe ao acaso um número de 1 a 3 e mostra o desenho correspondente. Joguem um contra o outro!</div>
+  <div class="cartao"><b>⚡ Jogo de reflexos</b><br>A placa espera um tempo ao acaso e mostra um ícone. Quem carregar primeiro no botão envia um número por rádio e ganha!</div>
+  <div class="cartao"><b>👣 Contador de passos</b><br>Uma variável <code>passos</code> aumenta 1 de cada vez que a placa é agitada. O botão A mostra o total e o A+B põe a zero.</div>
+  <div class="cartao"><b>🔦 Mensagens secretas</b><br>Cada número enviado por rádio corresponde a um desenho combinado. Façam uma tabela de “código secreto”.</div>
+</div>
+<h3>Ajuda: pedra, papel, tesoura</h3>
+<div class="codigo">
+  <span class="l"><span class="bloco b-mb-input">ao agitar</span></span>
+  <span class="in1"><span class="bloco b-variaveis">definir mao para</span> <span class="bloco b-mb-logic">escolher ao acaso de 1 a 3</span></span>
+  <span class="in1"><span class="bloco b-mb-logic">se</span> <span class="bloco b-variaveis">mao</span> <span class="bloco b-mb-logic">= 1</span> <span class="bloco b-mb-logic">então</span></span>
+  <span class="in2"><span class="bloco b-mb-basico">mostrar LEDs</span> (desenho da pedra: um quadrado pequeno)</span>
+  <span class="in1"><span class="bloco b-mb-logic">senão se</span> <span class="bloco b-variaveis">mao</span> <span class="bloco b-mb-logic">= 2</span> <span class="bloco b-mb-logic">então</span></span>
+  <span class="in2"><span class="bloco b-mb-basico">mostrar LEDs</span> (desenho do papel: um quadrado grande)</span>
+  <span class="in1"><span class="bloco b-mb-logic">senão</span></span>
+  <span class="in2"><span class="bloco b-mb-basico">mostrar ícone ✂️ (tesoura)</span></span>
+</div>
+
+<h2>3. Apresentar (1 minuto por par)</h2>
+<ol class="passos">
+  <li>Que projeto escolheram e para que serve?</li>
+  <li>Demonstrem o projeto a funcionar (na placa ou no simulador).</li>
+  <li>Que dificuldade tiveram e como a resolveram?</li>
+</ol>
+
+<h2>4. Autoavaliação</h2>
+<p>Preenche a <b>Ficha 9</b> (grelha de autoavaliação do período) e entrega-a na <b>tarefa da Aula 9 no Teams</b>, juntamente com a ligação do projeto.</p>
+<a class="botao" href="fichas/ficha09.pdf">📄 Ficha 9: Autoavaliação (PDF)</a>
+
+<h2>✅ Verifica o que aprendeste no período</h2>
+<div id="quiz"></div>
+
+<nav class="navaulas">
+  <a class="botao sec" href="aula08.html">← Aula 8</a>
+  <a class="botao" href="index.html">Todas as aulas</a>
+</nav>
+</main>
+<footer>TIC · 6.º ano · 2.º período · Pensamento computacional e programação</footer>
+<script>
+window.QUIZ = [
+  {p:"Para dois micro:bit comunicarem por rádio, têm de…", o:["estar ligados por cabo","estar no mesmo grupo de rádio","ter o mesmo nome","estar ligados à Internet"], c:1, e:"O grupo de rádio funciona como um canal."},
+  {p:"Qual destas é uma ESTRUTURA DE REPETIÇÃO?", o:["se … então","para sempre","mostrar número","ao agitar"], c:1, e:"'Para sempre' e 'repete' são ciclos."},
+  {p:"Qual destas é uma CONDIÇÃO?", o:["se temperatura > 25 então","mostrar ícone","pausa 200 ms","no início"], c:0, e:"Os blocos 'se' tomam decisões."},
+  {p:"Uma variável serve para…", o:["guardar um valor que pode mudar","desenhar","ligar a placa","apagar o programa"], c:0, e:"Pontos, passos, vidas… são variáveis."},
+  {p:"Encontraste um erro no teu programa e corrigiste-o. Fizeste…", o:["uma remistura","uma depuração (debugging)","uma transferência","uma pesquisa"], c:1, e:"Depurar é encontrar e corrigir erros."},
+  {p:"Qual é a ordem certa num computador?", o:["Saída → Entrada → Processamento","Entrada → Processamento → Saída","Processamento → Saída → Entrada","Não há ordem"], c:1, e:"Primeiro entram os dados, depois são processados e, por fim, há uma saída."}
+];
+</script>
+<script src="assets/quiz.js"></script>
+</body>
+</html>

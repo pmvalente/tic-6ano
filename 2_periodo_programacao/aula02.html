@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 2 · Conhecer o Scratch | TIC 6.º ano</title>
+<link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body>
+<header class="topo"><div class="wrap">
+  <div class="migalhas"><a href="index.html">TIC 6.º ano · 2.º período</a> › Aula 2</div>
+  <h1>Conhecer o Scratch</h1>
+  <p>O teu primeiro programa: um ator que anda e fala.</p>
+</div></header>
+
+<main>
+<section class="objetivos">
+  <h2>🎯 Hoje vais aprender a…</h2>
+  <ul>
+    <li>entrar no Scratch de forma segura;</li>
+    <li>identificar as partes do ecrã do Scratch;</li>
+    <li>juntar blocos para criar um pequeno programa.</li>
+  </ul>
+</section>
+
+<h2>1. Entrar no Scratch</h2>
+<ol class="passos">
+  <li>Abre o browser e vai a <a href="https://scratch.mit.edu" target="_blank" rel="noopener">scratch.mit.edu</a>.</li>
+  <li>Inicia sessão com a conta que o professor te indicar (conta da turma) e clica em <b>Criar</b>.</li>
+  <li>Se o ecrã estiver em inglês, clica no globo 🌐 no canto superior esquerdo e escolhe <b>Português</b>.</li>
+</ol>
+<div class="atencao">
+  <b>Palavras-passe seguras:</b> nunca partilhes a tua palavra-passe com colegas. Uma boa palavra-passe tem <b>pelo menos 12 caracteres</b>, mistura letras, números e símbolos e <b>não</b> tem o teu nome nem a tua data de nascimento.
+  Truque: usa uma frase que só tu conheces, por exemplo <code>OMeuGato!Come3Peixes</code>.
+</div>
+<div class="dica">No Scratch, nunca escrevas o teu nome completo, a morada, a escola ou o número de telefone no perfil nem nos projetos.</div>
+
+<h2>2. As partes do ecrã</h2>
+<table>
+  <tr><th>Zona</th><th>Para que serve</th></tr>
+  <tr><td><b>Palco</b> (em cima, à direita)</td><td>Onde o teu programa acontece. Clica na 🏳️ bandeira verde para começar e no 🛑 sinal vermelho para parar.</td></tr>
+  <tr><td><b>Atores</b> (em baixo, à direita)</td><td>As personagens e objetos. O gato é o ator que aparece logo no início.</td></tr>
+  <tr><td><b>Categorias e blocos</b> (à esquerda)</td><td>Os blocos estão arrumados por cores: Movimento, Aparência, Som, Eventos, Controlo…</td></tr>
+  <tr><td><b>Área de programação</b> (ao centro)</td><td>Arrasta os blocos para aqui e encaixa-os uns nos outros, como peças de LEGO.</td></tr>
+</table>
+
+<h2>3. O teu primeiro programa</h2>
+<p>Arrasta e encaixa estes blocos, por esta ordem:</p>
+<div class="codigo">
+  <span class="l"><span class="bloco b-eventos">Quando alguém clicar em 🏳️</span></span>
+  <span class="l"><span class="bloco b-movimento">vai para x: 0 y: 0</span></span>
+  <span class="l"><span class="bloco b-aparencia">diz Olá! durante 2 segundos</span></span>
+  <span class="l"><span class="bloco b-movimento">anda 100 passos</span></span>
+  <span class="l"><span class="bloco b-aparencia">diz Já cheguei! durante 2 segundos</span></span>
+</div>
+<p>Clica na bandeira verde. O gato vai para o centro do palco, cumprimenta, anda e volta a falar.</p>
+<div class="dica">O palco funciona como um mapa: <b>x</b> é a posição na horizontal (esquerda ↔ direita) e <b>y</b> na vertical (baixo ↕ cima). O centro é x: 0, y: 0.</div>
+
+<h2>4. Mover com o teclado</h2>
+<p>Agora vamos controlar o ator com as setas. Junta estes conjuntos de blocos:</p>
+<div class="codigo">
+  <span class="l"><span class="bloco b-eventos">Quando alguém pressionar a tecla seta para a direita</span></span>
+  <span class="l"><span class="bloco b-movimento">aponta na direção 90</span></span>
+  <span class="l"><span class="bloco b-movimento">anda 10 passos</span></span>
+</div>
+<div class="codigo">
+  <span class="l"><span class="bloco b-eventos">Quando alguém pressionar a tecla seta para a esquerda</span></span>
+  <span class="l"><span class="bloco b-movimento">aponta na direção -90</span></span>
+  <span class="l"><span class="bloco b-movimento">anda 10 passos</span></span>
+</div>
+<p>Faz o mesmo para as setas para cima (direção <b>0</b>) e para baixo (direção <b>180</b>).</p>
+<div class="dica">Se o gato ficar de cabeça para baixo, escolhe o ator e, em <b>Direção</b>, muda o estilo de rotação para “esquerda/direita”.</div>
+<div class="desafio">Muda o cenário (canto inferior direito, “Escolher um cenário”) e acrescenta um segundo ator que diga uma frase quando carregas na tecla <b>espaço</b>.</div>
+
+<h2>5. Guardar e entregar</h2>
+<ol class="passos">
+  <li>Dá um nome ao projeto (em cima, ao lado de “Partilhar”), por exemplo <code>Aula2_PrimeiroNome</code>.</li>
+  <li>Menu <b>Ficheiro → Guardar agora</b>.</li>
+  <li>Copia a ligação do projeto e entrega-a na <b>tarefa da Aula 2 no Teams</b>.</li>
+</ol>
+<a class="botao" href="fichas/ficha02.pdf">📄 Ficha 2 (PDF)</a>
+
+<h2>✅ Verifica o que aprendeste</h2>
+<div id="quiz"></div>
+
+<nav class="navaulas">
+  <a class="botao sec" href="aula01.html">← Aula 1</a>
+  <a class="botao" href="aula03.html">Aula 3 →</a>
+</nav>
+</main>
+<footer>TIC · 6.º ano · 2.º período · Pensamento computacional e programação</footer>
+<script>
+window.QUIZ = [
+  {p:"Onde é que o programa do Scratch acontece?", o:["Na área de programação","No palco","Na lista de atores","No menu Ficheiro"], c:1, e:"O palco mostra o resultado do programa."},
+  {p:"Qual destas palavras-passe é mais segura?", o:["joao2014","123456","OMeuGato!Come3Peixes","password"], c:2, e:"É longa e mistura maiúsculas, minúsculas, números e símbolos."},
+  {p:"Que bloco faz o programa começar quando clicas na bandeira verde?", o:["anda 10 passos","Quando alguém clicar em 🏳️","diz Olá!","aponta na direção 90"], c:1, e:"Os blocos amarelos de Eventos dão início aos programas."},
+  {p:"Qual é a posição do centro do palco?", o:["x: 100, y: 100","x: 0, y: 0","x: 240, y: 180","x: -1, y: -1"], c:1, e:"O centro do palco é o ponto (0, 0)."},
+  {p:"Que informação NÃO deves pôr no teu perfil do Scratch?", o:["O nome da tua personagem favorita","A tua morada","Uma cor de que gostas","O nome do teu projeto"], c:1, e:"Dados pessoais como a morada, a escola ou o telefone nunca se publicam."}
+];
+</script>
+<script src="assets/quiz.js"></script>
+</body>
+</html>

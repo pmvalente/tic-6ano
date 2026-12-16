@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 8 · Sensores do micro:bit | TIC 6.º ano</title>
+<link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body>
+<header class="topo"><div class="wrap">
+  <div class="migalhas"><a href="index.html">TIC 6.º ano · 2.º período</a> › Aula 8</div>
+  <h1>Sensores: o micro:bit sente o mundo</h1>
+  <p>Um dado eletrónico, um termómetro e um medidor de luz.</p>
+</div></header>
+
+<main>
+<section class="objetivos">
+  <h2>🎯 Hoje vais aprender a…</h2>
+  <ul>
+    <li>usar os sensores de movimento, temperatura e luz;</li>
+    <li>usar números aleatórios e variáveis no micro:bit;</li>
+    <li>tomar decisões com <span class="bloco b-mb-logic">se … então … senão</span> a partir dos dados de um sensor.</li>
+  </ul>
+</section>
+
+<h2>1. O que é um sensor?</h2>
+<p>Um <strong>sensor</strong> é um componente que <b>mede algo do mundo real</b> (movimento, temperatura, luz, som…) e transforma essa medição num <b>número</b> que o programa pode usar.</p>
+<p>Há sensores à tua volta: no telemóvel (rodar o ecrã), nas portas automáticas, nas luzes da rua que acendem quando escurece…</p>
+
+<h2>2. Dado eletrónico 🎲</h2>
+<div class="codigo">
+  <span class="l"><span class="bloco b-mb-input">ao agitar</span></span>
+  <span class="in1"><span class="bloco b-variaveis">definir dado para</span> <span class="bloco b-mb-logic">escolher ao acaso de 1 a 6</span></span>
+  <span class="in1"><span class="bloco b-mb-basico">mostrar número</span> <span class="bloco b-variaveis">dado</span></span>
+</div>
+<ol class="passos">
+  <li>Na categoria <b>Variáveis</b>, cria a variável <code>dado</code>.</li>
+  <li>O bloco <b>escolher ao acaso</b> está na categoria <b>Matemática</b>.</li>
+  <li>No simulador, clica no botão <b>SHAKE</b> (agitar) para testar. Na placa, abana o micro:bit!</li>
+</ol>
+<div class="desafio">Em vez de números, mostra as faces do dado com pontos. Usa <span class="bloco b-mb-logic">se dado = 1 então</span> <span class="bloco b-mb-basico">mostrar LEDs</span> com um ponto no centro, e assim por diante.</div>
+
+<h2>3. Termómetro 🌡️</h2>
+<div class="codigo">
+  <span class="l"><span class="bloco b-mb-input">quando o botão A é pressionado</span></span>
+  <span class="in1"><span class="bloco b-mb-basico">mostrar número</span> <span class="bloco b-mb-input">temperatura (°C)</span></span>
+</div>
+<p>Agora junta uma decisão:</p>
+<div class="codigo">
+  <span class="l"><span class="bloco b-mb-basico">para sempre</span></span>
+  <span class="in1"><span class="bloco b-mb-logic">se</span> <span class="bloco b-mb-input">temperatura (°C)</span> <span class="bloco b-mb-logic">&gt; 25</span> <span class="bloco b-mb-logic">então</span></span>
+  <span class="in2"><span class="bloco b-mb-basico">mostrar ícone ☀️ (ou um desenho de sol)</span></span>
+  <span class="in1"><span class="bloco b-mb-logic">senão</span></span>
+  <span class="in2"><span class="bloco b-mb-basico">mostrar ícone ❄️ (ou um desenho de floco de neve)</span></span>
+</div>
+<div class="dica">No simulador, aparece um termómetro ao lado da placa. Arrasta-o para cima e para baixo para simular o calor e o frio.</div>
+
+<h2>4. Medidor de luz 💡</h2>
+<p>Os próprios LED funcionam como sensor de luz! O valor vai de <b>0</b> (escuro) a <b>255</b> (muita luz).</p>
+<div class="codigo">
+  <span class="l"><span class="bloco b-mb-basico">para sempre</span></span>
+  <span class="in1"><span class="bloco b-mb-logic">se</span> <span class="bloco b-mb-input">nível de luz</span> <span class="bloco b-mb-logic">&lt; 50</span> <span class="bloco b-mb-logic">então</span></span>
+  <span class="in2"><span class="bloco b-mb-basico">mostrar ícone 🌙 (lua: está escuro)</span></span>
+  <span class="in1"><span class="bloco b-mb-logic">senão</span></span>
+  <span class="in2"><span class="bloco b-mb-basico">limpar ecrã</span></span>
+</div>
+<p>Isto é uma <b>luz de presença automática</b>, como a das ruas!</p>
+
+<h2>5. Investiga com dados 📊</h2>
+<p>Junta-te a um colega. Usem o termómetro para medir a temperatura em <b>3 sítios</b> da escola (sala, corredor, junto à janela, ao sol…). Registem os valores na ficha.</p>
+<div class="dica">Lembras-te da folha de cálculo do 1.º período? Podes pôr estes dados numa tabela e fazer um gráfico de barras!</div>
+
+<h2>6. Entregar</h2>
+<p>Publica o projeto (<b>Partilhar</b>) e entrega a ligação e a ficha preenchida na <b>tarefa da Aula 8 no Teams</b>.</p>
+<a class="botao" href="fichas/ficha08.pdf">📄 Ficha 8 (PDF)</a>
+
+<h2>✅ Verifica o que aprendeste</h2>
+<div id="quiz"></div>
+
+<nav class="navaulas">
+  <a class="botao sec" href="aula07.html">← Aula 7</a>
+  <a class="botao" href="aula09.html">Aula 9 →</a>
+</nav>
+</main>
+<footer>TIC · 6.º ano · 2.º período · Pensamento computacional e programação</footer>
+<script>
+window.QUIZ = [
+  {p:"O que faz um sensor?", o:["Mede algo do mundo real e transforma-o num número","Mostra imagens","Guarda ficheiros","Liga à Internet"], c:0, e:"Temperatura, luz, movimento… tudo vira um número."},
+  {p:"Que bloco usas para o programa reagir quando abanas o micro:bit?", o:["no início","ao agitar","quando o botão A é pressionado","limpar ecrã"], c:1, e:"O acelerómetro deteta quando a placa é agitada."},
+  {p:"O bloco 'escolher ao acaso de 1 a 6' é útil para…", o:["um dado","um termómetro","um relógio","um crachá"], c:0, e:"Escolhe um número diferente de cada vez, como um dado."},
+  {p:"O nível de luz vale 10. Pelo programa da luz de presença, o que acontece?", o:["O ecrã fica apagado","Aparece a lua, porque 10 < 50","Aparece o sol","O programa para"], c:1, e:"10 é menor do que 50, por isso a condição é verdadeira."},
+  {p:"Que tipo de gráfico é bom para comparar a temperatura em 3 sítios?", o:["Gráfico de barras","Nenhum","Fluxograma","Mapa de ideias"], c:0, e:"As barras comparam bem valores de categorias diferentes."}
+];
+</script>
+<script src="assets/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 3 · Repetições | TIC 6.º ano</title>
+<link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body>
+<header class="topo"><div class="wrap">
+  <div class="migalhas"><a href="index.html">TIC 6.º ano · 2.º período</a> › Aula 3</div>
+  <h1>Repetições: desenhar com ciclos</h1>
+  <p>Porque é que havemos de escrever 4 vezes o mesmo, se o computador pode repetir por nós?</p>
+</div></header>
+
+<main>
+<section class="objetivos">
+  <h2>🎯 Hoje vais aprender a…</h2>
+  <ul>
+    <li>usar os blocos <span class="bloco b-controlo">repete</span> e <span class="bloco b-controlo">repete para sempre</span>;</li>
+    <li>desenhar figuras geométricas com a extensão Caneta;</li>
+    <li>encontrar padrões num algoritmo.</li>
+  </ul>
+</section>
+
+<h2>1. O que é um ciclo?</h2>
+<p>Um <strong>ciclo</strong> (ou repetição) é um conjunto de instruções que se repete várias vezes. Em vez de escrevermos o mesmo passo muitas vezes, dizemos ao computador <b>quantas vezes</b> o deve repetir.</p>
+<table>
+  <tr><th>Sem ciclo</th><th>Com ciclo</th></tr>
+  <tr>
+    <td>
+      <div class="codigo">
+        <span class="l"><span class="bloco b-movimento">anda 100 passos</span></span>
+        <span class="l"><span class="bloco b-movimento">gira ↻ 90 graus</span></span>
+        <span class="l"><span class="bloco b-movimento">anda 100 passos</span></span>
+        <span class="l"><span class="bloco b-movimento">gira ↻ 90 graus</span></span>
+        <span class="l"><span class="bloco b-movimento">anda 100 passos</span></span>
+        <span class="l"><span class="bloco b-movimento">gira ↻ 90 graus</span></span>
+        <span class="l"><span class="bloco b-movimento">anda 100 passos</span></span>
+        <span class="l"><span class="bloco b-movimento">gira ↻ 90 graus</span></span>
+      </div>
+    </td>
+    <td>
+      <div class="codigo">
+        <span class="l"><span class="bloco b-controlo">repete 4 vezes</span></span>
+        <span class="in1"><span class="bloco b-movimento">anda 100 passos</span></span>
+        <span class="in1"><span class="bloco b-movimento">gira ↻ 90 graus</span></span>
+      </div>
+      <p>Mais curto, mais fácil de ler e mais fácil de alterar!</p>
+    </td>
+  </tr>
+</table>
+
+<h2>2. Ligar a caneta</h2>
+<ol class="passos">
+  <li>Cria um projeto novo no Scratch.</li>
+  <li>No canto inferior esquerdo, clica em <b>Adicionar uma extensão</b> (botão azul) e escolhe <b>Caneta</b>.</li>
+  <li>Aparece uma nova categoria verde com blocos como <span class="bloco b-operadores">baixa a caneta</span> e <span class="bloco b-operadores">apaga tudo</span>.</li>
+</ol>
+
+<h2>3. Desenhar um quadrado</h2>
+<div class="codigo">
+  <span class="l"><span class="bloco b-eventos">Quando alguém clicar em 🏳️</span></span>
+  <span class="l"><span class="bloco b-operadores">apaga tudo</span></span>
+  <span class="l"><span class="bloco b-movimento">vai para x: 0 y: 0</span></span>
+  <span class="l"><span class="bloco b-movimento">aponta na direção 90</span></span>
+  <span class="l"><span class="bloco b-operadores">baixa a caneta</span></span>
+  <span class="l"><span class="bloco b-controlo">repete 4 vezes</span></span>
+  <span class="in1"><span class="bloco b-movimento">anda 100 passos</span></span>
+  <span class="in1"><span class="bloco b-movimento">gira ↻ 90 graus</span></span>
+  <span class="in1"><span class="bloco b-controlo">espera 0.5 segundos</span></span>
+  <span class="l"><span class="bloco b-operadores">levanta a caneta</span></span>
+</div>
+<div class="dica">O bloco <span class="bloco b-controlo">espera 0.5 segundos</span> serve só para veres o desenho a ser feito passo a passo.</div>
+
+<h2>4. Descobre o padrão</h2>
+<p>Para desenhar qualquer polígono regular, o ator tem de dar <b>uma volta completa (360°)</b>. Por isso, em cada canto gira <b>360 ÷ número de lados</b>.</p>
+<table>
+  <tr><th>Figura</th><th>Lados (repete)</th><th>Gira</th></tr>
+  <tr><td>Triângulo</td><td>3</td><td>360 ÷ 3 = 120°</td></tr>
+  <tr><td>Quadrado</td><td>4</td><td>360 ÷ 4 = 90°</td></tr>
+  <tr><td>Pentágono</td><td>5</td><td>?</td></tr>
+  <tr><td>Hexágono</td><td>6</td><td>?</td></tr>
+  <tr><td>Octógono</td><td>8</td><td>?</td></tr>
+</table>
+<p>Completa a tabela na ficha e experimenta cada figura no Scratch.</p>
+
+<h2>5. Repete para sempre: uma flor</h2>
+<p>Dentro de um ciclo podes pôr outro ciclo! Este programa desenha um quadrado, roda um bocadinho e volta a desenhar, até formar uma flor:</p>
+<div class="codigo">
+  <span class="l"><span class="bloco b-eventos">Quando alguém clicar em 🏳️</span></span>
+  <span class="l"><span class="bloco b-operadores">apaga tudo</span></span>
+  <span class="l"><span class="bloco b-operadores">baixa a caneta</span></span>
+  <span class="l"><span class="bloco b-controlo">repete 12 vezes</span></span>
+  <span class="in1"><span class="bloco b-controlo">repete 4 vezes</span></span>
+  <span class="in2"><span class="bloco b-movimento">anda 80 passos</span></span>
+  <span class="in2"><span class="bloco b-movimento">gira ↻ 90 graus</span></span>
+  <span class="in1"><span class="bloco b-movimento">gira ↻ 30 graus</span></span>
+  <span class="in1"><span class="bloco b-operadores">adiciona 10 à cor da caneta</span></span>
+</div>
+<p>O bloco <span class="bloco b-controlo">repete para sempre</span> nunca acaba: só para quando clicas no 🛑. É útil em jogos, para o programa estar sempre a verificar o que acontece.</p>
+<div class="desafio">Cria a tua própria flor ou estrela. Muda o número de repetições, os ângulos e as cores. Consegues desenhar um círculo? (Pista: repete 360 vezes, anda 1 passo, gira 1 grau.)</div>
+
+<h2>6. Entregar</h2>
+<p>Guarda o projeto como <code>Aula3_PrimeiroNome</code> e entrega a ligação na <b>tarefa da Aula 3 no Teams</b>.</p>
+<a class="botao" href="fichas/ficha03.pdf">📄 Ficha 3 (PDF)</a>
+
+<h2>✅ Verifica o que aprendeste</h2>
+<div id="quiz"></div>
+
+<nav class="navaulas">
+  <a class="botao sec" href="aula02.html">← Aula 2</a>
+  <a class="botao" href="aula04.html">Aula 4 →</a>
+</nav>
+</main>
+<footer>TIC · 6.º ano · 2.º período · Pensamento computacional e programação</footer>
+<script>
+window.QUIZ = [
+  {p:"Para que serve um ciclo (repetição)?", o:["Para apagar o programa","Para repetir instruções várias vezes sem as escrever de novo","Para mudar a cor do ator","Para guardar o projeto"], c:1, e:"O ciclo repete as instruções que estão lá dentro."},
+  {p:"Para desenhar um triângulo, quantos graus deve o ator girar em cada canto?", o:["60","90","120","180"], c:2, e:"360 ÷ 3 = 120 graus."},
+  {p:"Quantas vezes se repete o bloco 'repete 6 vezes' para desenhar um hexágono?", o:["4","5","6","8"], c:2, e:"Um hexágono tem 6 lados."},
+  {p:"Quando é que o bloco 'repete para sempre' termina?", o:["Ao fim de 10 vezes","Quando o ator chega ao fim do palco","Só quando clicas no sinal vermelho de parar","Nunca começa"], c:2, e:"É um ciclo infinito: só para quando paras o programa."},
+  {p:"Que bloco tens de usar para o ator começar a deixar rasto?", o:["apaga tudo","baixa a caneta","levanta a caneta","esconde-te"], c:1, e:"Com a caneta em baixo, o ator desenha por onde passa."}
+];
+</script>
+<script src="assets/quiz.js"></script>
+</body>
+</html>

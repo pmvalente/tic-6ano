@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 6 · Analisar os dados | TIC 6.º ano</title>
+<link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body class="p3">
+<header class="topo"><div class="wrap">
+  <div class="migalhas"><a href="index.html">TIC 6.º ano · 3.º período</a> › Aula 6</div>
+  <h1>Analisar os dados: do Forms ao gráfico</h1>
+  <p>As respostas chegaram! Agora vamos descobrir o que nos dizem.</p>
+</div></header>
+
+<main>
+<section class="objetivos">
+  <h2>🎯 Hoje vais aprender a…</h2>
+  <ul>
+    <li>exportar as respostas do Forms para o Excel;</li>
+    <li>contar respostas e calcular médias com funções;</li>
+    <li>escolher o gráfico certo e tirar conclusões.</li>
+  </ul>
+</section>
+
+<h2>1. Ver os resultados no Forms</h2>
+<p>Abre o formulário e clica no separador <b>Respostas</b>. O Forms já mostra um resumo com gráficos simples. É um bom primeiro olhar!</p>
+
+<h2>2. Abrir no Excel</h2>
+<ol class="passos">
+  <li>No separador <b>Respostas</b>, clica em <b>Abrir resultados no Excel</b>.</li>
+  <li>Guarda o ficheiro na pasta <b>Ficheiros</b> do canal do grupo, no Teams, para todos poderem trabalhar nele.</li>
+  <li>Cada <b>linha</b> é a resposta de um aluno e cada <b>coluna</b> é uma pergunta.</li>
+  <li>Apaga as colunas de que não precisas (por exemplo, “Hora de início” e “Hora de conclusão”).</li>
+</ol>
+
+<h2>3. Contar respostas: a função CONTAR.SE</h2>
+<p>Lembras-te das funções do 1.º período? Numa zona livre da folha, faz uma pequena tabela-resumo:</p>
+<table>
+  <tr><th></th><th>A (Aparelho)</th><th>B (N.º de alunos)</th></tr>
+  <tr><td>1</td><td>Telemóvel</td><td><code>=CONTAR.SE(D:D;"Telemóvel")</code></td></tr>
+  <tr><td>2</td><td>Tablet</td><td><code>=CONTAR.SE(D:D;"Tablet")</code></td></tr>
+  <tr><td>3</td><td>Computador</td><td><code>=CONTAR.SE(D:D;"Computador")</code></td></tr>
+  <tr><td>4</td><td>Televisão</td><td><code>=CONTAR.SE(D:D;"Televisão")</code></td></tr>
+</table>
+<p>Aqui, <b>D:D</b> é a coluna com as respostas a essa pergunta. Troca-a pela letra da tua coluna! O texto entre aspas tem de ser <b>igual</b> à opção do formulário.</p>
+<div class="dica">Para perguntas de número (ex.: horas de sono), usa <code>=MÉDIA(E:E)</code>, <code>=MÁXIMO(E:E)</code> e <code>=MÍNIMO(E:E)</code>.</div>
+
+<h2>4. Escolher o gráfico certo</h2>
+<table>
+  <tr><th>Gráfico</th><th>Melhor para…</th></tr>
+  <tr><td>📊 <b>Colunas / barras</b></td><td>Comparar quantidades entre categorias (ex.: desportos preferidos).</td></tr>
+  <tr><td>🥧 <b>Circular</b></td><td>Mostrar partes de um todo, com poucas categorias (ex.: % de alunos que leem / não leem).</td></tr>
+  <tr><td>📈 <b>Linhas</b></td><td>Mostrar a evolução ao longo do tempo (ex.: temperatura em cada dia da semana).</td></tr>
+</table>
+<ol class="passos">
+  <li>Seleciona a tabela-resumo (nomes e números).</li>
+  <li><b>Inserir → Gráfico</b> e escolhe o tipo.</li>
+  <li>Dá um <b>título</b> claro ao gráfico (ex.: “Aparelho mais usado pelos alunos do 6.º ano”).</li>
+  <li>Acrescenta os <b>rótulos de dados</b> (o “+” ao lado do gráfico) para se verem os números.</li>
+</ol>
+
+<h2>5. Tirar conclusões</h2>
+<p>Um gráfico sozinho não chega: temos de dizer <b>o que ele mostra</b>. Para cada gráfico, escreve uma conclusão:</p>
+<div class="cartao">
+  📝 <i>“A maioria dos alunos (18 em 25) usa mais o telemóvel. Só 2 alunos usam mais o computador.”</i><br>
+  📝 <i>“Em média, os alunos dormem 8,5 horas. Os especialistas recomendam 9 a 12 horas para a nossa idade, por isso muitos alunos dormem menos do que deviam.”</i>
+</div>
+<div class="dica">A melhor conclusão <b>compara</b> os vossos dados com a informação que pesquisaram em fontes fiáveis (Aula 4).</div>
+
+<h2>6. Organizar as fontes</h2>
+<p>O investigador do grupo junta, num documento Word na pasta do canal, <b>todas as fontes</b> usadas até agora, no formato que aprendeste na Aula 3.</p>
+<a class="botao" href="fichas/ficha06.pdf">📄 Ficha 6 (PDF)</a>
+
+<h2>✅ Verifica o que aprendeste</h2>
+<div id="quiz"></div>
+
+<nav class="navaulas">
+  <a class="botao sec" href="aula05.html">← Aula 5</a>
+  <a class="botao" href="aula07.html">Aula 7 →</a>
+</nav>
+</main>
+<footer>TIC · 6.º ano · 3.º período · Investigar, criar e partilhar</footer>
+<script>
+window.QUIZ = [
+  {p:"No Excel exportado do Forms, cada linha corresponde a…", o:["uma pergunta","a resposta de um aluno","um gráfico","uma fonte"], c:1, e:"Cada linha é uma pessoa que respondeu; cada coluna é uma pergunta."},
+  {p:"Que função conta quantas vezes aparece 'Futebol' na coluna C?", o:["=SOMA(C:C)","=CONTAR.SE(C:C;\"Futebol\")","=MÉDIA(C:C)","=MÁXIMO(C:C)"], c:1, e:"CONTAR.SE conta as células que cumprem uma condição."},
+  {p:"Que gráfico é melhor para comparar o número de alunos em 5 desportos?", o:["Colunas/barras","Linhas","Nenhum","Circular com 20 fatias"], c:0, e:"As barras comparam categorias facilmente."},
+  {p:"Para saber quantas horas dormem os alunos, em média, usas…", o:["=CONTAR.SE","=MÉDIA","=MÍNIMO","=SE"], c:1, e:"MÉDIA soma todos os valores e divide pelo número de valores."},
+  {p:"Qual é a melhor conclusão?", o:["Fizemos um gráfico.","O gráfico é azul.","A maioria dos alunos (18 em 25) usa mais o telemóvel.","Os dados são dados."], c:2, e:"Uma conclusão diz o que os dados mostram, com números."}
+];
+</script>
+<script src="assets/quiz.js"></script>
+</body>
+</html>

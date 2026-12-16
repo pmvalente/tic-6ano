@@ -1,0 +1,192 @@
+/* TIC 6.º ano — estilo partilhado */
+:root {
+  --acento: #e8590c;
+  --acento-claro: #fff1e6;
+  --tinta: #1f2430;
+  --suave: #5b6272;
+  --fundo: #fbfaf7;
+  --cartao: #ffffff;
+  --linha: #e6e2da;
+  --ok: #2b8a3e;
+  --erro: #c92a2a;
+  --raio: 14px;
+}
+body.p3 { --acento: #1971c2; --acento-claro: #e7f1fc; }
+
+* { box-sizing: border-box; }
+html { font-size: 18px; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  color: var(--tinta);
+  background: var(--fundo);
+  line-height: 1.6;
+}
+a { color: var(--acento); }
+img { max-width: 100%; }
+
+header.topo {
+  background: var(--acento);
+  color: #fff;
+  padding: 1.4rem 1rem 1.6rem;
+}
+header.topo .wrap { max-width: 860px; margin: 0 auto; }
+header.topo .migalhas { font-size: .8rem; opacity: .9; }
+header.topo .migalhas a { color: #fff; }
+header.topo h1 { margin: .3rem 0 .2rem; font-size: 1.9rem; line-height: 1.2; }
+header.topo p { margin: 0; opacity: .95; }
+
+main { max-width: 860px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+h2 { font-size: 1.35rem; margin: 2rem 0 .6rem; padding-bottom: .3rem; border-bottom: 3px solid var(--acento-claro); }
+h3 { font-size: 1.1rem; margin: 1.4rem 0 .4rem; }
+
+.objetivos {
+  background: var(--acento-claro);
+  border-left: 6px solid var(--acento);
+  border-radius: var(--raio);
+  padding: .8rem 1.2rem;
+}
+.objetivos h2 { border: 0; margin: 0 0 .3rem; font-size: 1.1rem; }
+.objetivos ul { margin: 0; padding-left: 1.2rem; }
+
+.cartao {
+  background: var(--cartao);
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+  padding: 1rem 1.2rem;
+  margin: 1rem 0;
+}
+.dica, .atencao, .desafio {
+  border-radius: var(--raio);
+  padding: .8rem 1.1rem;
+  margin: 1rem 0;
+}
+.dica { background: #ebfbee; border: 1px solid #b2f2bb; }
+.atencao { background: #fff5f5; border: 1px solid #ffc9c9; }
+.desafio { background: #fff9db; border: 1px solid #ffe066; }
+.dica::before { content: "💡 Dica  "; font-weight: 700; }
+.atencao::before { content: "⚠️ Atenção  "; font-weight: 700; }
+.desafio::before { content: "🏆 Desafio extra  "; font-weight: 700; }
+
+ol.passos { counter-reset: passo; list-style: none; padding: 0; }
+ol.passos > li {
+  counter-increment: passo;
+  position: relative;
+  padding: .7rem .9rem .7rem 3.2rem;
+  margin: .6rem 0;
+  background: var(--cartao);
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+}
+ol.passos > li::before {
+  content: counter(passo);
+  position: absolute; left: .8rem; top: .7rem;
+  width: 1.8rem; height: 1.8rem; border-radius: 50%;
+  background: var(--acento); color: #fff;
+  display: grid; place-items: center; font-weight: 700; font-size: .9rem;
+}
+
+/* Blocos de programação (desenho simplificado) */
+.bloco {
+  display: inline-block;
+  padding: .15rem .6rem;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: 600;
+  font-size: .9rem;
+  margin: .1rem 0;
+  white-space: nowrap;
+}
+.b-eventos { background: #d4a017; }
+.b-movimento { background: #4c97ff; }
+.b-aparencia { background: #9966ff; }
+.b-som { background: #cf63cf; }
+.b-controlo { background: #e6a100; }
+.b-sensores { background: #4cb0d8; }
+.b-operadores { background: #40bf4a; }
+.b-variaveis { background: #ff8c1a; }
+.b-mb-basico { background: #1e90ff; }
+.b-mb-input { background: #d400d4; }
+.b-mb-led { background: #5c2d91; }
+.b-mb-radio { background: #e3008c; }
+.b-mb-loops { background: #00aa00; }
+.b-mb-logic { background: #00a4a6; }
+.codigo {
+  background: #f4f2ee;
+  border: 1px dashed #cfc8bb;
+  border-radius: 10px;
+  padding: .7rem 1rem;
+  margin: .6rem 0;
+  line-height: 2;
+}
+.codigo .in1 { margin-left: 1.5rem; display: block; }
+.codigo .in2 { margin-left: 3rem; display: block; }
+.codigo .l { display: block; }
+
+table { border-collapse: collapse; width: 100%; margin: .8rem 0; background: #fff; }
+th, td { border: 1px solid var(--linha); padding: .45rem .6rem; text-align: left; vertical-align: top; }
+th { background: var(--acento-claro); }
+
+.botao {
+  display: inline-block;
+  background: var(--acento);
+  color: #fff;
+  text-decoration: none;
+  padding: .55rem 1rem;
+  border-radius: 10px;
+  font-weight: 600;
+  margin: .2rem .3rem .2rem 0;
+}
+.botao.sec { background: #fff; color: var(--acento); border: 2px solid var(--acento); }
+
+/* Lista de aulas (índice) */
+.grelha { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: .9rem; }
+.grelha a.aula {
+  display: block; text-decoration: none; color: var(--tinta);
+  background: #fff; border: 1px solid var(--linha); border-radius: var(--raio);
+  padding: .9rem 1rem; transition: transform .1s, box-shadow .1s;
+}
+.grelha a.aula:hover { transform: translateY(-2px); box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+.grelha .num { font-size: .8rem; font-weight: 700; color: var(--acento); text-transform: uppercase; letter-spacing: .05em; }
+.grelha .tit { font-weight: 700; font-size: 1.05rem; display: block; margin: .15rem 0 .25rem; }
+.grelha .desc { font-size: .88rem; color: var(--suave); }
+
+/* Quiz */
+.quiz .pergunta { background: #fff; border: 1px solid var(--linha); border-radius: var(--raio); padding: .9rem 1.1rem; margin: .8rem 0; }
+.quiz .pergunta p { margin: 0 0 .5rem; font-weight: 600; }
+.quiz label { display: block; padding: .35rem .6rem; border-radius: 8px; cursor: pointer; }
+.quiz label:hover { background: var(--acento-claro); }
+.quiz label.certa { background: #d3f9d8; }
+.quiz label.errada { background: #ffe3e3; }
+.quiz .feedback { font-size: .9rem; margin-top: .4rem; }
+.quiz .resultado { font-size: 1.15rem; font-weight: 700; margin-top: .8rem; }
+.quiz button { font: inherit; font-weight: 600; background: var(--acento); color: #fff; border: 0; border-radius: 10px; padding: .55rem 1.1rem; cursor: pointer; }
+.quiz button:disabled { opacity: .5; cursor: default; }
+
+nav.navaulas { display: flex; justify-content: space-between; gap: 1rem; margin-top: 2.5rem; flex-wrap: wrap; }
+footer { text-align: center; font-size: .8rem; color: var(--suave); padding: 1.5rem 1rem 2rem; }
+
+/* Fichas e planos para imprimir (PDF) */
+body.folha { background: #fff; font-size: 11pt; }
+body.folha main { max-width: none; padding: 0; }
+.cab-ficha { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid var(--acento); padding-bottom: .3rem; margin-bottom: .8rem; }
+.cab-ficha h1 { font-size: 1.4rem; margin: 0; color: var(--acento); }
+.cab-ficha .esc { font-size: .8rem; color: var(--suave); text-align: right; }
+.dados-aluno { display: grid; grid-template-columns: 3fr 1fr 1fr; gap: .8rem; font-size: .9rem; margin-bottom: .8rem; }
+.dados-aluno span { border-bottom: 1px solid #999; padding-bottom: .1rem; }
+.linhas { border-bottom: 1px solid #bbb; height: 1.7rem; }
+.caixa { border: 1.5px solid #888; border-radius: 8px; min-height: 5rem; margin: .4rem 0; }
+.quebra { page-break-before: always; break-before: page; }
+.ex { margin: .9rem 0; break-inside: avoid; }
+.ex > b:first-child { color: var(--acento); }
+@page { size: A4; margin: 14mm 14mm 14mm 14mm; }
+@media print {
+  html { font-size: 11pt; }
+  header.topo, nav.navaulas, footer, .so-ecra { display: none !important; }
+  body { background: #fff; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+@media (max-width: 600px) {
+  html { font-size: 16px; }
+  header.topo h1 { font-size: 1.5rem; }
+}

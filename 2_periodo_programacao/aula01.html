@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 1 · Algoritmos | TIC 6.º ano</title>
+<link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body>
+<header class="topo"><div class="wrap">
+  <div class="migalhas"><a href="index.html">TIC 6.º ano · 2.º período</a> › Aula 1</div>
+  <h1>Algoritmos: dar instruções a uma máquina</h1>
+  <p>Antes de programar, temos de aprender a pensar como um programador.</p>
+</div></header>
+
+<main>
+<section class="objetivos">
+  <h2>🎯 Hoje vais aprender a…</h2>
+  <ul>
+    <li>explicar o que é um algoritmo;</li>
+    <li>escrever instruções claras e pela ordem certa;</li>
+    <li>ler e desenhar um fluxograma simples.</li>
+  </ul>
+</section>
+
+<h2>1. O que é um algoritmo?</h2>
+<p>Um <strong>algoritmo</strong> é uma <strong>sequência de passos, pela ordem certa, para resolver um problema</strong> ou fazer uma tarefa.</p>
+<p>Usas algoritmos todos os dias sem dares por isso: uma receita, as instruções para montar um brinquedo ou o caminho de casa para a escola.</p>
+<div class="cartao">
+  <strong>Um bom algoritmo é:</strong>
+  <ul>
+    <li><b>Claro:</b> cada passo só pode ser entendido de uma maneira.</li>
+    <li><b>Ordenado:</b> os passos estão pela ordem certa.</li>
+    <li><b>Finito:</b> tem um fim.</li>
+  </ul>
+</div>
+<p>Os computadores <strong>não adivinham</strong>: fazem exatamente o que lhes mandamos, nem mais nem menos. Por isso as instruções têm de ser muito precisas.</p>
+
+<h2>2. Atividade: o robô humano 🤖</h2>
+<p>Em pares, um aluno é o <b>programador</b> e o outro é o <b>robô</b>. O robô só obedece a estes comandos:</p>
+<table>
+  <tr><th>Comando</th><th>O que o robô faz</th></tr>
+  <tr><td>⬆️ AVANÇA</td><td>Dá um passo em frente</td></tr>
+  <tr><td>↩️ VIRA À ESQUERDA</td><td>Roda 90° para a esquerda, sem sair do lugar</td></tr>
+  <tr><td>↪️ VIRA À DIREITA</td><td>Roda 90° para a direita, sem sair do lugar</td></tr>
+  <tr><td>✋ PEGA</td><td>Pega no objeto que está à sua frente</td></tr>
+</table>
+<ol class="passos">
+  <li>O professor coloca um objeto (por exemplo, um estojo) num ponto da sala.</li>
+  <li>O programador escreve o algoritmo <b>em papel</b>, antes de dizer qualquer comando.</li>
+  <li>O programador lê os comandos, um de cada vez. O robô cumpre-os <b>à letra</b>.</li>
+  <li>Se o robô não chegar ao objeto, há um <b>erro</b> no algoritmo. Corrijam e tentem outra vez!</li>
+</ol>
+<div class="dica">Encontrar e corrigir erros num programa chama-se <b>depurar</b> (em inglês, <i>debugging</i>). Os programadores fazem isto a toda a hora!</div>
+
+<h2>3. Fluxogramas: algoritmos em desenho</h2>
+<p>Um <strong>fluxograma</strong> mostra um algoritmo com formas e setas. Cada forma tem um significado:</p>
+<table>
+  <tr><th>Forma</th><th>Significado</th></tr>
+  <tr><td>⬭ Oval</td><td>Início ou fim</td></tr>
+  <tr><td>▭ Retângulo</td><td>Ação (fazer alguma coisa)</td></tr>
+  <tr><td>◇ Losango</td><td>Pergunta ou decisão (resposta Sim ou Não)</td></tr>
+  <tr><td>→ Seta</td><td>Indica qual é o passo seguinte</td></tr>
+</table>
+
+<h3>Exemplo: atravessar a passadeira</h3>
+<div class="cartao" style="text-align:center">
+<svg viewBox="0 0 420 430" width="100%" style="max-width:420px" role="img" aria-label="Fluxograma: atravessar a passadeira">
+  <defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#333"/></marker></defs>
+  <g font-family="Segoe UI, Arial" font-size="14" text-anchor="middle" fill="#1f2430">
+    <ellipse cx="160" cy="30" rx="60" ry="22" fill="#d3f9d8" stroke="#333"/><text x="160" y="35">Início</text>
+    <line x1="160" y1="52" x2="160" y2="80" stroke="#333" marker-end="url(#s)"/>
+    <rect x="70" y="82" width="180" height="40" rx="4" fill="#dbe4ff" stroke="#333"/><text x="160" y="107">Parar na passadeira</text>
+    <line x1="160" y1="122" x2="160" y2="150" stroke="#333" marker-end="url(#s)"/>
+    <polygon points="160,152 250,197 160,242 70,197" fill="#fff3bf" stroke="#333"/><text x="160" y="193">O semáforo</text><text x="160" y="210">está verde?</text>
+    <line x1="250" y1="197" x2="330" y2="197" stroke="#333" marker-end="url(#s)"/><text x="285" y="189">Não</text>
+    <rect x="332" y="177" width="80" height="40" rx="4" fill="#dbe4ff" stroke="#333"/><text x="372" y="202">Esperar</text>
+    <path d="M372,177 L372,135 L165,135" fill="none" stroke="#333" marker-end="url(#s)"/>
+    <line x1="160" y1="242" x2="160" y2="270" stroke="#333" marker-end="url(#s)"/><text x="178" y="262">Sim</text>
+    <rect x="50" y="272" width="220" height="40" rx="4" fill="#dbe4ff" stroke="#333"/><text x="160" y="297">Olhar para os dois lados</text>
+    <line x1="160" y1="312" x2="160" y2="340" stroke="#333" marker-end="url(#s)"/>
+    <rect x="80" y="342" width="160" height="34" rx="4" fill="#dbe4ff" stroke="#333"/><text x="160" y="364">Atravessar</text>
+    <line x1="160" y1="376" x2="160" y2="392" stroke="#333" marker-end="url(#s)"/>
+    <ellipse cx="160" cy="410" rx="50" ry="18" fill="#ffd8d8" stroke="#333"/><text x="160" y="415">Fim</text>
+  </g>
+</svg>
+</div>
+<p>Repara no losango: conforme a resposta à pergunta, o algoritmo segue por um caminho diferente. Quando a resposta é “Não”, a seta volta para trás e a pergunta repete-se até a resposta ser “Sim”.</p>
+
+<h2>4. Agora é contigo</h2>
+<p>Faz a <b>Ficha 1</b>: vais escrever e desenhar algoritmos do dia a dia.</p>
+<a class="botao" href="fichas/ficha01.pdf">📄 Ficha 1 (PDF)</a>
+<div class="desafio">Desenha o fluxograma de “fazer uma chamada de vídeo a um amigo” e inclui pelo menos uma pergunta (losango).</div>
+
+<div class="atencao">Postura correta ao computador: costas apoiadas, pés no chão, ecrã à altura dos olhos e a um braço de distância. Faz uma pausa para os olhos de 20 em 20 minutos!</div>
+
+<h2>✅ Verifica o que aprendeste</h2>
+<div id="quiz"></div>
+
+<nav class="navaulas">
+  <a class="botao sec" href="index.html">← Todas as aulas</a>
+  <a class="botao" href="aula02.html">Aula 2 →</a>
+</nav>
+</main>
+<footer>TIC · 6.º ano · 2.º período · Pensamento computacional e programação</footer>
+<script>
+window.QUIZ = [
+  {p:"O que é um algoritmo?", o:["Um tipo de computador","Uma sequência ordenada de passos para resolver um problema","Um jogo de computador","Uma palavra-passe"], c:1, e:"Um algoritmo é uma sequência de passos, pela ordem certa."},
+  {p:"Num fluxograma, que forma representa uma pergunta ou decisão?", o:["Oval","Retângulo","Losango","Seta"], c:2, e:"O losango tem sempre duas saídas: Sim e Não."},
+  {p:"Porque é que as instruções para um computador têm de ser muito precisas?", o:["Porque o computador faz exatamente o que lhe mandamos","Porque o computador é lento","Porque o computador adivinha o que queremos","Não precisam de ser precisas"], c:0, e:"O computador não adivinha nem interpreta: cumpre à letra."},
+  {p:"Como se chama o processo de encontrar e corrigir erros num algoritmo?", o:["Navegar","Depurar","Formatar","Guardar"], c:1, e:"Depurar (debugging) é encontrar e corrigir erros."},
+  {p:"Num fluxograma, a oval serve para indicar…", o:["uma ação","uma decisão","o início ou o fim","uma repetição"], c:2, e:"Todo o fluxograma começa e acaba numa oval."}
+];
+</script>
+<script src="assets/quiz.js"></script>
+</body>
+</html>
