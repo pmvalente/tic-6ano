@@ -274,3 +274,14 @@ body.folha main { max-width: none; padding: 0; }
   .scr-palco { width: 60%; margin: 0 auto; }
   .scr-direita { grid-column: 1 / -1; }
 }
+
+/* ---------- Página Socorro! (ajuda.html) ---------- */
+details.problema { background: var(--cartao); border: 1px solid var(--linha); border-radius: var(--raio); margin: .6rem 0; }
+details.problema summary { cursor: pointer; padding: .8rem 1rem; font-weight: 700; }
+details.problema[open] summary { border-bottom: 1px solid var(--linha); }
+details.problema .resposta { padding: .2rem 1rem .6rem; }
+.legenda-zonas { list-style: none; padding: 0; }
+.legenda-zonas li { display: flex; gap: .6rem; align-items: baseline; margin: .4rem 0; }
+.legenda-zonas .n-zona { flex: none; }
+kbd { border: 1px solid #bbb; border-bottom-width: 3px; border-radius: 6px; padding: 0 .4rem; background: #fff; font-family: inherit; font-size: .9em; }
+header.topo .link-socorro { float: right; color: #fff; font-weight: 700; font-size: .85rem; background: rgba(255,255,255,.2); padding: .15rem .6rem; border-radius: 999px; text-decoration: none; }
