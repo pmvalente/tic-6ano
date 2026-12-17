@@ -228,3 +228,16 @@ body.folha main { max-width: none; padding: 0; }
 .ic-designer::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M4 19L15 8' stroke='%237B3FB8' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='M16 2l1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1z' fill='%23F2B705'/%3E%3Cpath d='M7 3l.6 1.4L9 5l-1.4.6L7 7l-.6-1.4L5 5l1.4-.6z' fill='%23C77DFF'/%3E%3Cpath d='M19 11l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6z' fill='%23C77DFF'/%3E%3C/svg%3E"); }
 .ic-imagens::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect x='2' y='4' width='18' height='14' rx='2' fill='%23fff' stroke='%232B7CD3' stroke-width='1.6'/%3E%3Ccircle cx='15' cy='8.5' r='1.8' fill='%23F2B705'/%3E%3Cpath d='M3 17l5-6 4 4 3-3 4 5z' fill='%232E9E4F'/%3E%3C/svg%3E"); }
 .ic-partilhar::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Ccircle cx='9' cy='7' r='3.5' fill='%232B7CD3'/%3E%3Cpath d='M3 19c0-4 2.7-6.5 6-6.5s6 2.5 6 6.5z' fill='%232B7CD3'/%3E%3Ccircle cx='17' cy='16' r='4.5' fill='%232E9E4F'/%3E%3Cpath d='M17 13.8v4.4M14.8 16h4.4' stroke='%23fff' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E"); }
+/* Ícones sozinhos, sem caixa (como a bandeira verde nos blocos). Uso: <span class="ic-so ic-bandeira" role="img" aria-label="bandeira verde"></span> */
+.ic-so::before {
+  content: "";
+  display: inline-block;
+  width: 1.15em;
+  height: 1.15em;
+  vertical-align: -0.2em;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+.ic-bandeira::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 2v17' stroke='%2345993d' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpath d='M5 3c4-2 6 2 11 0v8c-5 2-7-2-11 0z' fill='%234cbf56' stroke='%2345993d' stroke-width='1.2'/%3E%3C/svg%3E"); }
+.ic-parar::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M7.3 2h7.4L20 7.3v7.4L14.7 20H7.3L2 14.7V7.3z' fill='%23EC5959' stroke='%23B84848' stroke-width='1'/%3E%3C/svg%3E"); }
